@@ -1,0 +1,6 @@
+# Pi(리눅스)에서 그대로 실행되도록 줄바꿈은 LF
+* text=auto eol=lf
+*.tflite binary
+*.keras binary
+*.npz binary
+*.png binary

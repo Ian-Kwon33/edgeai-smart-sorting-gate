@@ -1,0 +1,22 @@
+{
+  "model": "MobileNetV2 alpha=0.35 (ImageNet)",
+  "params": 415332,
+  "epochs": [
+    12,
+    40
+  ],
+  "val_keras": 98.21428571428571,
+  "size_kb": {
+    "fp32": 1600.0,
+    "int8": 635.7
+  },
+  "test_keras": 97.82608695652173,
+  "test_keras_per_class": {
+    "snack": 100.0,
+    "can": 100.0,
+    "box": 90.5,
+    "empty": 100.0
+  },
+  "test_fp32_tflite": 97.82608695652173,
+  "test_int8_tflite": 97.82608695652173
+}

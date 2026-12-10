@@ -1,0 +1,4 @@
+0 snack class_id=0
+1 can class_id=1
+2 box class_id=2
+3 empty class_id=254

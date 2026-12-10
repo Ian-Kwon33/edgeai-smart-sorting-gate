@@ -1,0 +1,20 @@
+# 실행하면 생기는 것
+__pycache__/
+*.pyc
+.venv/
+logs/
+
+# 촬영 데이터 (설명 문서만 올린다)
+data/*
+!data/README.md
+
+# 압축 파일, 강의자료, 보고서, 개인 메모
+*.zip
+*.tar.gz
+*.pdf
+*.docx
+*.pptx
+~$*
+archive/
+양식/
+NodeA_할일표.md

@@ -1,0 +1,5 @@
+# 학습용 (PC 또는 Colab). 라즈베리파이에서는 필요 없다.
+# TensorFlow 는 파이썬 3.9~3.12(또는 3.13) 에서 설치된다. 3.14 에서는 안 된다.
+tensorflow>=2.16
+numpy
+matplotlib
