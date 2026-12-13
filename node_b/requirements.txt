@@ -1,0 +1,4 @@
+pyserial
+spidev
+gpiozero
+rpi-hardware-pwm
