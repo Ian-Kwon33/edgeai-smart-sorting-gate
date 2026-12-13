@@ -1,0 +1,8 @@
+model=pre_node_a_int8.tflite  tau=70%  trials=30/30  cancelled=0
+accuracy = 13/30 = 43.3%  (병은 UNKNOWN, 빈 판은 empty 가 정답)
+게이트가 움직이는 판정(snack/can/box) = 17/30
+true \ pred : snack  can  box  empty  UNKNOWN
+pet   : 0  7  0  0  3
+lotion : 0  1  9  0  0
+empty : 0  0  0  10  0
+capture+classify ms : median 108.5  max 138.7

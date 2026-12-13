@@ -1,0 +1,16 @@
+time,state,event,detail
+00:32:02.408,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+00:32:02.408,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+00:32:02.410,IDLE,SERVO,angle=0 pulse=1500
+00:32:02.410,IDLE,FSM,IDLE->IDLE (부팅)
+00:32:12.761,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:32:23.138,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:32:33.514,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:32:43.889,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:32:54.266,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:33:04.643,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:33:15.020,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:33:25.396,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:33:35.774,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:33:35.828,IDLE,LINK_STATS,"Node A {'tx': 186, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+00:33:35.872,IDLE,LINK_STATS,"Node C {'tx': 186, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"

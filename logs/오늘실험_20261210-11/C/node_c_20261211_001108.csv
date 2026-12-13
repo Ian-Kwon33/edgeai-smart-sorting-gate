@@ -1,0 +1,3 @@
+time,event,detail,metric,pass
+00:12:31.201,SERVO_CAL,slope=-9.283 icpt=1500.0 csv=servo_cal_raw_20261211_001206.csv,before=44.17 after=43.82,False
+00:18:36.961,LINK_STATS,"{'tx': 490, 'rx': 930, 'ack_rx': 41, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,

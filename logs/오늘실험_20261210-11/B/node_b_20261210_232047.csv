@@ -1,0 +1,54 @@
+time,state,event,detail
+23:20:47.097,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+23:20:47.097,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+23:20:47.099,IDLE,SERVO,angle=0 pulse=1500
+23:20:47.099,IDLE,FSM,IDLE->IDLE (부팅)
+23:20:47.248,IDLE,HEARTBEAT,Node C alive
+23:20:55.661,IDLE,HEARTBEAT,Node A alive
+23:20:55.890,IDLE,GESTURE_RX,circle prob=98
+23:20:55.890,READY,FSM,IDLE->READY (circle 제스처)
+23:20:57.469,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:03.499,READY,GESTURE_RX,tap prob=100
+23:21:04.994,READY,GESTURE_RX,circle prob=100
+23:21:07.836,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:08.958,READY,REQ_TX,seq=44 light=588 (조이스틱 CHECK)
+23:21:08.958,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=44)
+23:21:08.979,WAIT_RESULT,RESULT_RX,class=0x01 conf=98 infer_ms=2 latency_ms=20 seq=14
+23:21:08.979,WAIT_RESULT,EVENT_TX,ref_seq=44 class=0x01 conf=98 latency_ms=20
+23:21:08.979,SORTING,FSM,WAIT_RESULT->SORTING (class 1)
+23:21:09.996,READY,FSM,"SORTING->READY (분류 완료, 0° 복귀)"
+23:21:18.215,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:28.591,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:31.104,READY,GESTURE_RX,tap prob=100
+23:21:38.970,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:49.347,READY,LOOP,"평균 20.7ms, 최대 24ms"
+23:21:59.725,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:02.507,READY,GESTURE_RX,tap prob=100
+23:22:10.102,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:20.480,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:30.857,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:41.235,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:51.611,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:22:54.892,READY,GESTURE_RX,tap prob=100
+23:22:57.589,E_STOP,FSM,READY->E_STOP (버튼)
+23:23:01.987,E_STOP,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:09.100,IDLE,FSM,E_STOP->IDLE (RESET)
+23:23:09.100,IDLE,SERVO,angle=0 pulse=1500
+23:23:12.358,IDLE,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:22.735,IDLE,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:33.111,IDLE,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:43.489,IDLE,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:53.868,IDLE,LOOP,"평균 20.8ms, 최대 24ms"
+23:23:59.264,READY,FSM,IDLE->READY (조이스틱 START)
+23:24:04.245,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:24:11.240,READY,REQ_TX,seq=152 light=582 (조이스틱 CHECK)
+23:24:11.240,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=152)
+23:24:11.261,WAIT_RESULT,RESULT_RX,class=0x01 conf=98 infer_ms=2 latency_ms=20 seq=197
+23:24:11.261,WAIT_RESULT,EVENT_TX,ref_seq=152 class=0x01 conf=98 latency_ms=20
+23:24:11.261,SORTING,FSM,WAIT_RESULT->SORTING (class 1)
+23:24:12.278,READY,FSM,"SORTING->READY (분류 완료, 0° 복귀)"
+23:24:14.623,READY,LOOP,"평균 20.8ms, 최대 24ms"
+23:24:15.268,READY,HEARTBEAT,Node C lost
+23:24:15.268,FAULT,FSM,READY->FAULT (Node C 하트비트 3초 없음)
+23:24:17.529,FAULT,LINK_STATS,"Node A {'tx': 422, 'rx': 204, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+23:24:17.580,FAULT,LINK_STATS,"Node C {'tx': 426, 'rx': 212, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"

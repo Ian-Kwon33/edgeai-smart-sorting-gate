@@ -1,0 +1,25 @@
+time,event,detail,metric,pass
+23:26:50.400,GESTURE,tap prob=100,,
+23:26:50.400,TAP,분류 결과 없음,,
+23:26:51.300,GESTURE_TX,tap,900,False
+23:27:05.073,EVENT,ref_seq=20 class=EMPTY conf=100,20,
+23:27:09.308,EVENT,ref_seq=30 class=snack conf=100,20,
+23:27:21.224,EVENT,ref_seq=55 class=snack conf=100,20,
+23:27:40.005,EVENT,ref_seq=97 class=can conf=84,20,
+23:27:47.920,EVENT,ref_seq=113 class=can conf=80,21,
+23:27:51.387,EVENT,ref_seq=121 class=can conf=100,20,
+23:28:08.555,EVENT,ref_seq=157 class=can conf=99,20,
+23:28:15.300,GESTURE,tap prob=100,,
+23:28:15.300,TAP,ref_seq=157 predicted=can,,
+23:28:15.302,GESTURE_TX,tap,2,True
+23:28:20.076,EVENT,ref_seq=182 class=can conf=100,20,
+23:28:23.627,EVENT,ref_seq=191 class=can conf=100,20,
+23:28:48.576,EXT1_LED_BOOST,mode=1 duty=100% adc=2173,2055,False
+23:28:50.032,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.00 ms, 최대 20.05 ms, 표본 6085",,
+23:28:50.694,EXT1_LED_BOOST,mode=0 duty=0% adc=557,2055,
+23:28:57.856,EVENT,ref_seq=5 class=EMPTY conf=100,20,
+23:29:07.531,EVENT,ref_seq=26 class=box conf=98,21,
+23:29:15.316,EVENT,ref_seq=44 class=box conf=100,21,
+23:29:22.437,EVENT,ref_seq=60 class=box conf=100,20,
+23:29:25.740,EVENT,ref_seq=68 class=can conf=71,20,
+23:30:04.165,LINK_STATS,"{'tx': 204, 'rx': 392, 'ack_rx': 1, 'nack_rx': 0, 'nack_tx': 0, 'retx': 2, 'dup': 0, 'badsum': 0, 'send_fail': 1}",,

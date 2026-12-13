@@ -1,0 +1,1 @@
+time,req_seq,result_seq,tau,trigger,light_adc,class_id,class,conf,capture_ms,pre_ms,infer_ms,total_ms,acked,tries

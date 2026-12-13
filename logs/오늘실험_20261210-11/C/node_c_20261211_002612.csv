@@ -1,0 +1,33 @@
+time,event,detail,metric,pass
+00:26:14.833,GESTURE,circle prob=98,,
+00:26:14.835,GESTURE_TX,circle,2,True
+00:26:27.103,EVENT,ref_seq=102 class=EMPTY conf=89,41,
+00:26:31.794,EVENT,ref_seq=113 class=snack conf=100,20,
+00:26:45.037,EVENT,ref_seq=141 class=snack conf=100,20,
+00:26:54.191,EVENT,ref_seq=162 class=snack conf=100,20,
+00:26:54.533,GESTURE,circle prob=92,,
+00:26:54.535,GESTURE_TX,circle,2,True
+00:27:06.133,GESTURE,tap prob=96,,
+00:27:06.133,TAP,ref_seq=162 predicted=snack,,
+00:27:06.135,GESTURE_TX,tap,2,True
+00:27:07.633,GESTURE,tap prob=100,,
+00:27:07.633,TAP,ref_seq=162 predicted=snack,,
+00:27:07.635,GESTURE_TX,tap,2,True
+00:27:09.733,GESTURE,tap prob=100,,
+00:27:09.733,TAP,ref_seq=162 predicted=snack,,
+00:27:09.735,GESTURE_TX,tap,2,True
+00:27:11.233,GESTURE,tap prob=100,,
+00:27:11.233,TAP,ref_seq=162 predicted=snack,,
+00:27:11.236,GESTURE_TX,tap,2,True
+00:27:12.833,GESTURE,shake prob=100,,
+00:27:12.856,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,23.3,True
+00:27:14.933,GESTURE,circle prob=96,,
+00:27:14.936,GESTURE_TX,circle,2,True
+00:27:20.533,GESTURE,tap prob=99,,
+00:27:20.533,TAP,ref_seq=162 predicted=snack,,
+00:27:20.535,GESTURE_TX,tap,2,True
+00:27:23.633,GESTURE,tap prob=91,,
+00:27:23.633,TAP,ref_seq=162 predicted=snack,,
+00:27:23.635,GESTURE_TX,tap,2,True
+00:27:28.728,LINK_STATS,"{'tx': 87, 'rx': 164, 'ack_rx': 10, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,
+00:27:28.735,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.00 ms, 최대 20.06 ms, 표본 3764",,

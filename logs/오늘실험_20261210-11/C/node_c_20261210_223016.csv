@@ -1,0 +1,262 @@
+time,event,detail,metric,pass
+22:30:19.303,GESTURE,circle prob=100,,
+22:30:19.305,GESTURE_TX,circle,2,True
+22:30:20.903,GESTURE,shake prob=100,,
+22:30:20.905,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.1,True
+22:30:22.503,GESTURE,shake prob=100,,
+22:30:22.505,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.1,True
+22:30:24.003,GESTURE,shake prob=100,,
+22:30:24.005,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.1,True
+22:30:25.603,GESTURE,shake prob=100,,
+22:30:25.605,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.1,True
+22:30:27.203,GESTURE,shake prob=100,,
+22:30:27.205,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:28.703,GESTURE,shake prob=100,,
+22:30:28.705,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:30.303,GESTURE,shake prob=100,,
+22:30:30.305,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:31.903,GESTURE,shake prob=100,,
+22:30:31.905,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:33.403,GESTURE,shake prob=100,,
+22:30:33.405,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.3,True
+22:30:35.003,GESTURE,shake prob=100,,
+22:30:35.005,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:36.603,GESTURE,shake prob=100,,
+22:30:36.605,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:38.103,GESTURE,shake prob=100,,
+22:30:38.105,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.2,True
+22:30:39.703,GESTURE,shake prob=100,,
+22:30:39.705,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:41.203,GESTURE,shake prob=100,,
+22:30:41.205,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:30:42.803,GESTURE,shake prob=100,,
+22:30:42.805,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:44.303,GESTURE,shake prob=100,,
+22:30:44.305,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:45.903,GESTURE,shake prob=100,,
+22:30:45.905,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:47.403,GESTURE,shake prob=100,,
+22:30:47.405,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:49.003,GESTURE,shake prob=100,,
+22:30:49.005,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:50.603,GESTURE,shake prob=100,,
+22:30:50.617,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.9,True
+22:30:52.203,GESTURE,shake prob=100,,
+22:30:52.205,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:53.703,GESTURE,shake prob=100,,
+22:30:53.705,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,2.2,True
+22:30:55.303,GESTURE,shake prob=100,,
+22:30:55.309,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,5.8,True
+22:32:16.195,SERVO_CAL,slope=66.213 icpt=1500.0 csv=servo_cal_raw_20261210_223151.csv,before=18.67 after=19.16,False
+22:32:16.243,GESTURE,shake prob=100,,
+22:32:16.268,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,24.8,True
+22:32:17.843,GESTURE,shake prob=100,,
+22:32:17.867,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,24.2,True
+22:32:19.343,GESTURE,shake prob=100,,
+22:32:19.362,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,19.0,True
+22:32:20.943,GESTURE,shake prob=100,,
+22:32:20.961,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.8,True
+22:32:22.443,GESTURE,shake prob=100,,
+22:32:22.456,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,12.9,True
+22:32:24.043,GESTURE,shake prob=100,,
+22:32:24.055,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,11.4,True
+22:32:25.543,GESTURE,shake prob=100,,
+22:32:25.549,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,5.6,True
+22:32:27.143,GESTURE,shake prob=100,,
+22:32:27.168,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,24.7,True
+22:32:28.743,GESTURE,shake prob=100,,
+22:32:28.767,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,23.6,True
+22:32:30.343,GESTURE,shake prob=100,,
+22:32:30.366,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,22.4,True
+22:32:31.843,GESTURE,shake prob=100,,
+22:32:31.860,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,16.8,True
+22:32:33.343,GESTURE,shake prob=100,,
+22:32:33.355,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,11.3,True
+22:32:34.943,GESTURE,shake prob=100,,
+22:32:34.953,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,9.7,True
+22:32:36.443,GESTURE,shake prob=100,,
+22:32:36.468,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,25.0,True
+22:32:38.043,GESTURE,shake prob=100,,
+22:32:38.068,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,24.4,True
+22:32:39.643,GESTURE,shake prob=100,,
+22:32:39.666,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,22.9,True
+22:32:41.143,GESTURE,shake prob=100,,
+22:32:41.161,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,17.8,True
+22:32:42.643,GESTURE,shake prob=100,,
+22:32:42.657,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.6,True
+22:32:44.143,GESTURE,circle prob=100,,
+22:32:44.145,GESTURE_TX,circle,2,True
+22:32:45.643,GESTURE,circle prob=100,,
+22:32:45.645,GESTURE_TX,circle,2,True
+22:32:47.543,GESTURE,circle prob=100,,
+22:32:47.545,GESTURE_TX,circle,2,True
+22:32:48.843,EVENT,ref_seq=240 class=EMPTY conf=100,20,
+22:32:49.043,GESTURE,circle prob=100,,
+22:32:49.045,GESTURE_TX,circle,2,True
+22:32:49.674,EVENT,ref_seq=244 class=EMPTY conf=100,20,
+22:32:50.340,EVENT,ref_seq=247 class=EMPTY conf=100,20,
+22:32:51.743,GESTURE,tap prob=100,,
+22:32:51.743,TAP,ref_seq=247 predicted=EMPTY,,
+22:32:51.745,GESTURE_TX,tap,2,True
+22:32:53.543,GESTURE,shake prob=100,,
+22:32:53.560,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.2,True
+22:32:55.143,GESTURE,shake prob=100,,
+22:32:55.159,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,15.9,True
+22:32:56.743,GESTURE,tap prob=100,,
+22:32:56.743,TAP,ref_seq=247 predicted=EMPTY,,
+22:32:56.745,GESTURE_TX,tap,2,True
+22:32:58.243,GESTURE,tap prob=100,,
+22:32:58.243,TAP,ref_seq=247 predicted=EMPTY,,
+22:32:58.245,GESTURE_TX,tap,2,True
+22:32:59.843,GESTURE,circle prob=100,,
+22:32:59.845,GESTURE_TX,circle,2,True
+22:33:01.443,GESTURE,circle prob=100,,
+22:33:01.445,GESTURE_TX,circle,2,True
+22:33:23.443,GESTURE,tap prob=100,,
+22:33:23.443,TAP,ref_seq=247 predicted=EMPTY,,
+22:33:23.445,GESTURE_TX,tap,2,True
+22:33:29.743,GESTURE,circle prob=100,,
+22:33:29.745,GESTURE_TX,circle,2,True
+22:33:31.343,GESTURE,shake prob=100,,
+22:33:31.358,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,15.3,True
+22:33:33.043,GESTURE,circle prob=99,,
+22:33:33.045,GESTURE_TX,circle,2,True
+22:33:34.843,GESTURE,circle prob=100,,
+22:33:34.845,GESTURE_TX,circle,2,True
+22:33:36.443,GESTURE,circle prob=100,,
+22:33:36.445,GESTURE_TX,circle,2,True
+22:33:38.343,GESTURE,circle prob=100,,
+22:33:38.345,GESTURE_TX,circle,2,True
+22:33:39.943,GESTURE,shake prob=100,,
+22:33:39.945,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.2,True
+22:33:42.843,GESTURE,tap prob=90,,
+22:33:42.843,TAP,ref_seq=247 predicted=EMPTY,,
+22:33:42.845,GESTURE_TX,tap,2,True
+22:33:44.343,GESTURE,circle prob=100,,
+22:33:44.345,GESTURE_TX,circle,2,True
+22:33:45.943,GESTURE,shake prob=100,,
+22:33:45.968,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,25.0,True
+22:33:47.543,GESTURE,shake prob=100,,
+22:33:47.545,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,2.1,True
+22:33:49.343,GESTURE,shake prob=99,,
+22:33:49.362,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,18.4,True
+22:33:50.943,GESTURE,shake prob=100,,
+22:33:50.959,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,15.9,True
+22:33:52.543,GESTURE,shake prob=100,,
+22:33:52.558,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,14.6,True
+22:33:54.143,GESTURE,shake prob=100,,
+22:33:54.156,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.0,True
+22:33:55.743,GESTURE,shake prob=100,,
+22:33:55.754,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,11.1,True
+22:33:57.343,GESTURE,shake prob=100,,
+22:33:57.352,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,9.0,True
+22:33:58.943,GESTURE,shake prob=100,,
+22:33:58.951,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,8.2,True
+22:34:00.543,GESTURE,shake prob=100,,
+22:34:00.550,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,6.1,True
+22:34:02.143,GESTURE,shake prob=100,,
+22:34:02.168,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,25.3,True
+22:34:03.743,GESTURE,shake prob=100,,
+22:34:03.768,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,24.6,True
+22:34:05.343,GESTURE,shake prob=100,,
+22:34:05.367,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,23.4,True
+22:34:06.943,GESTURE,shake prob=100,,
+22:34:06.965,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,22.0,True
+22:34:08.543,GESTURE,shake prob=100,,
+22:34:08.565,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,21.4,True
+22:34:10.043,GESTURE,shake prob=100,,
+22:34:10.059,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,15.9,True
+22:34:11.643,GESTURE,shake prob=100,,
+22:34:11.657,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,14.3,True
+22:34:13.243,GESTURE,shake prob=100,,
+22:34:13.256,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,13.2,True
+22:34:14.743,GESTURE,shake prob=100,,
+22:34:14.751,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,7.9,True
+22:34:16.343,GESTURE,shake prob=100,,
+22:34:16.350,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,6.8,True
+22:34:17.843,GESTURE,shake prob=100,,
+22:34:17.866,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,23.2,True
+22:34:19.318,EXT1_LED_BOOST,mode=1 duty=99% adc=1863,207,True
+22:34:19.343,GESTURE,shake prob=100,,
+22:34:19.362,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,18.8,True
+22:34:20.943,GESTURE,shake prob=100,,
+22:34:20.961,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.7,True
+22:34:21.395,EXT1_LED_BOOST,mode=0 duty=0% adc=727,207,
+22:34:22.443,GESTURE,shake prob=100,,
+22:34:22.456,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.3,True
+22:34:22.870,EXT1_LED_BOOST,mode=1 duty=100% adc=1514,519,False
+22:34:24.043,GESTURE,shake prob=100,,
+22:34:24.056,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,12.4,True
+22:34:24.926,EXT1_LED_BOOST,mode=0 duty=0% adc=612,519,
+22:34:25.543,GESTURE,shake prob=100,,
+22:34:25.551,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,7.7,True
+22:34:27.143,GESTURE,shake prob=100,,
+22:34:27.149,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,6.1,True
+22:34:28.743,GESTURE,shake prob=100,,
+22:34:28.748,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,5.1,True
+22:34:30.343,GESTURE,shake prob=100,,
+22:34:30.367,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,24.1,True
+22:34:31.843,GESTURE,shake prob=100,,
+22:34:31.862,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,18.7,True
+22:34:33.343,GESTURE,shake prob=100,,
+22:34:33.357,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.5,True
+22:34:34.943,GESTURE,shake prob=100,,
+22:34:34.955,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,12.1,True
+22:34:36.543,GESTURE,shake prob=100,,
+22:34:36.553,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,10.3,True
+22:34:38.043,GESTURE,shake prob=100,,
+22:34:38.048,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,5.2,True
+22:34:39.643,GESTURE,shake prob=100,,
+22:34:39.667,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,23.9,True
+22:34:41.143,GESTURE,shake prob=100,,
+22:34:41.162,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,18.6,True
+22:34:42.743,GESTURE,shake prob=100,,
+22:34:42.761,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.9,True
+22:34:44.343,GESTURE,shake prob=100,,
+22:34:44.360,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,16.7,True
+22:34:45.843,GESTURE,shake prob=100,,
+22:34:45.855,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,11.3,True
+22:34:47.443,GESTURE,shake prob=100,,
+22:34:47.454,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,10.9,True
+22:34:48.943,GESTURE,shake prob=100,,
+22:34:48.949,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,5.4,True
+22:34:50.443,GESTURE,shake prob=100,,
+22:34:50.464,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,21.2,True
+22:34:52.043,GESTURE,shake prob=100,,
+22:34:52.063,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,19.6,True
+22:34:53.543,GESTURE,shake prob=100,,
+22:34:53.558,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,15.2,True
+22:34:55.143,GESTURE,shake prob=100,,
+22:34:55.156,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.2,True
+22:34:56.743,GESTURE,shake prob=100,,
+22:34:56.755,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,11.9,True
+22:34:58.343,GESTURE,shake prob=100,,
+22:34:58.354,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,10.7,True
+22:34:59.943,GESTURE,shake prob=100,,
+22:34:59.952,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,9.3,True
+22:35:01.443,GESTURE,shake prob=100,,
+22:35:01.468,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,25.0,True
+22:35:02.943,GESTURE,shake prob=100,,
+22:35:02.963,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,20.1,True
+22:35:04.543,GESTURE,shake prob=100,,
+22:35:04.562,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,19.1,True
+22:35:06.143,GESTURE,shake prob=100,,
+22:35:06.161,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.6,True
+22:35:07.743,GESTURE,shake prob=100,,
+22:35:07.760,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,17.1,True
+22:35:09.243,GESTURE,shake prob=100,,
+22:35:09.255,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,11.7,True
+22:35:10.743,GESTURE,shake prob=100,,
+22:35:10.749,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,5.9,True
+22:35:12.343,GESTURE,shake prob=100,,
+22:35:12.368,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,24.9,True
+22:35:13.843,GESTURE,shake prob=100,,
+22:35:13.863,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,20.1,True
+22:35:15.343,GESTURE,shake prob=100,,
+22:35:15.358,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,14.9,True
+22:35:16.943,GESTURE,shake prob=100,,
+22:35:16.957,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=-1 tries=1,13.5,True
+22:35:18.443,GESTURE,circle prob=100,,
+22:35:18.445,GESTURE_TX,circle,2,True
+22:35:35.262,LINK_STATS,"{'tx': 487, 'rx': 804, 'ack_rx': 164, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,
+22:35:35.271,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.06 ms, 최대 25.09 ms, 표본 15867",,

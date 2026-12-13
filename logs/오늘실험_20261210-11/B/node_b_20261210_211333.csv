@@ -1,0 +1,40 @@
+time,state,event,detail
+21:13:33.363,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+21:13:33.364,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+21:13:33.387,IDLE,SERVO,angle=0 pulse=1500
+21:13:33.387,IDLE,FSM,IDLE->IDLE (부팅)
+21:13:43.404,IDLE,LOW_LIGHT,adc=2460 > 기준 2200+100
+21:13:43.777,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:13:47.182,IDLE,LIGHT_RECOVER,recover_ms=3778 duty=100% pass=False
+21:13:48.083,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2198 recover_ms=3778 ack=False tries=3
+21:13:49.363,IDLE,LIGHT_NORMAL,adc=742
+21:13:50.264,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=742 recover_ms=3778 ack=False tries=3
+21:13:52.561,IDLE,LOW_LIGHT,adc=2307 > 기준 2200+100
+21:13:53.121,IDLE,LIGHT_RECOVER,recover_ms=560 duty=100% pass=False
+21:13:54.022,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2104 recover_ms=560 ack=False tries=3
+21:13:54.160,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:13:55.195,IDLE,LIGHT_NORMAL,adc=587
+21:13:56.096,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=587 recover_ms=560 ack=False tries=3
+21:14:04.522,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:14:08.135,IDLE,LOW_LIGHT,adc=2370 > 기준 2200+100
+21:14:14.901,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:14:18.555,IDLE,LIGHT_RECOVER,recover_ms=10420 duty=100% pass=False
+21:14:19.456,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2051 recover_ms=10420 ack=False tries=3
+21:14:22.542,IDLE,LIGHT_NORMAL,adc=1190
+21:14:23.165,IDLE,LOW_LIGHT,adc=2308 > 기준 2200+100
+21:14:23.443,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=1190 recover_ms=10420 ack=False tries=3
+21:14:23.622,IDLE,LIGHT_RECOVER,recover_ms=457 duty=100% pass=True
+21:14:24.523,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2059 recover_ms=457 ack=False tries=3
+21:14:25.283,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:14:25.741,IDLE,LIGHT_NORMAL,adc=1617
+21:14:26.641,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=1617 recover_ms=457 ack=False tries=3
+21:14:35.660,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:14:46.035,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:14:50.268,IDLE,LOW_LIGHT,adc=2342 > 기준 2200+100
+21:14:51.015,IDLE,LIGHT_RECOVER,recover_ms=747 duty=100% pass=False
+21:14:51.916,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2138 recover_ms=747 ack=False tries=3
+21:14:56.410,IDLE,LOOP,"평균 20.8ms, 최대 30ms"
+21:15:00.747,IDLE,LIGHT_NORMAL,adc=635
+21:15:01.647,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=635 recover_ms=747 ack=False tries=3
+21:15:03.375,IDLE,LINK_STATS,"Node A {'tx': 179, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+21:15:03.421,IDLE,LINK_STATS,"Node C {'tx': 210, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 20, 'dup': 0, 'badsum': 0, 'send_fail': 10}"

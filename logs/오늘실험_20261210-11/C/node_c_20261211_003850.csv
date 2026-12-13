@@ -1,0 +1,128 @@
+time,event,detail,metric,pass
+00:39:39.209,EVENT,ref_seq=103 class=EMPTY conf=100,21,
+00:39:45.395,EVENT,ref_seq=117 class=snack conf=100,20,
+00:39:49.215,EVENT,ref_seq=127 class=snack conf=100,20,
+00:39:53.202,EVENT,ref_seq=137 class=snack conf=100,20,
+00:39:59.160,EVENT,ref_seq=150 class=snack conf=100,20,
+00:40:07.879,EVENT,ref_seq=169 class=can conf=100,20,
+00:40:13.379,EVENT,ref_seq=182 class=can conf=100,20,
+00:40:17.387,EVENT,ref_seq=192 class=can conf=100,21,
+00:40:32.269,EVENT,ref_seq=224 class=can conf=99,20,
+00:40:47.234,EXT1_LED_BOOST,mode=1 duty=100% adc=2198,2968,False
+00:40:52.713,EXT1_LED_BOOST,mode=0 duty=0% adc=632,2968,
+00:40:57.383,EXT1_LED_BOOST,mode=1 duty=100% adc=1971,4088,False
+00:40:59.459,EXT1_LED_BOOST,mode=0 duty=0% adc=569,4088,
+00:41:12.369,EXT1_LED_BOOST,mode=1 duty=100% adc=2174,892,False
+00:41:15.691,EXT1_LED_BOOST,mode=0 duty=0% adc=599,892,
+00:41:17.518,EVENT,ref_seq=59 class=can conf=100,20,
+00:41:24.409,EVENT,ref_seq=75 class=can conf=100,20,
+00:41:33.126,EVENT,ref_seq=94 class=box conf=100,20,
+00:42:07.019,EVENT,ref_seq=163 class=box conf=98,20,
+00:42:16.817,EVENT,ref_seq=185 class=box conf=98,21,
+00:42:21.467,EVENT,ref_seq=196 class=box conf=97,21,
+00:42:27.073,EVENT,ref_seq=209 class=can conf=75,21,
+00:42:31.283,GESTURE,tap prob=100,,
+00:42:31.283,TAP,ref_seq=209 predicted=can,,
+00:42:31.286,GESTURE_TX,tap,2,True
+00:42:38.900,TRUTH,ref_seq=209 true=box,,
+00:42:45.380,EVENT,ref_seq=248 class=box conf=79,21,
+00:43:07.401,EVENT,ref_seq=37 class=snack conf=97,20,
+00:43:12.483,GESTURE,tap prob=100,,
+00:43:12.483,TAP,ref_seq=37 predicted=snack,,
+00:43:12.486,GESTURE_TX,tap,2,True
+00:43:16.924,TRUTH,ref_seq=37 true=EMPTY,,
+00:43:19.899,EVENT,ref_seq=64 class=snack conf=97,20,
+00:43:27.683,GESTURE,tap prob=100,,
+00:43:27.684,TAP,ref_seq=64 predicted=snack,,
+00:43:27.686,GESTURE_TX,tap,2,True
+00:43:32.188,TRUTH,ref_seq=64 true=EMPTY,,
+00:43:57.278,EVENT,ref_seq=141 class=box conf=73,20,
+00:44:02.283,GESTURE,tap prob=100,,
+00:44:02.286,TAP,ref_seq=141 predicted=box,,
+00:44:02.288,GESTURE_TX,tap,2,True
+00:44:06.293,TRUTH,ref_seq=141 true=EMPTY,,
+00:44:08.633,EVENT,ref_seq=165 class=box conf=71,20,
+00:44:18.617,EVENT,ref_seq=187 class=box conf=100,20,
+00:44:23.434,EVENT,ref_seq=198 class=box conf=100,20,
+00:44:26.694,EVENT,ref_seq=206 class=box conf=100,20,
+00:44:28.937,EVENT,ref_seq=213 class=box conf=100,20,
+00:44:36.990,EVENT,ref_seq=231 class=snack conf=100,20,
+00:44:43.800,EVENT,ref_seq=246 class=snack conf=100,21,
+00:44:54.407,EVENT,ref_seq=14 class=can conf=99,20,
+00:45:12.283,GESTURE,shake prob=98,,
+00:45:12.300,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,16.4,True
+00:45:20.188,EVENT,ref_seq=68 class=can conf=100,20,
+00:45:41.317,EVENT,ref_seq=112 class=box conf=77,20,
+00:45:56.551,EVENT,ref_seq=144 class=UNKNOWN conf=57,20,
+00:45:56.551,EXT1_LED_BOOST,mode=2 duty=0% adc=581,0,
+00:46:05.983,GESTURE,shake prob=100,,
+00:46:05.997,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,13.6,True
+00:46:09.545,EVENT,ref_seq=173 class=UNKNOWN conf=54,20,
+00:46:09.546,EXT1_LED_BOOST,mode=2 duty=0% adc=568,0,
+00:46:23.983,GESTURE,shake prob=97,,
+00:46:23.991,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,7.8,True
+00:46:26.378,EVENT,ref_seq=209 class=UNKNOWN conf=72,20,
+00:46:26.378,EXT1_LED_BOOST,mode=2 duty=0% adc=563,0,
+00:46:52.568,EVENT,ref_seq=7 class=snack conf=100,20,
+00:47:12.849,EVENT,ref_seq=49 class=can conf=99,20,
+00:47:14.968,EVENT,ref_seq=55 class=can conf=100,21,
+00:47:22.183,GESTURE,circle prob=100,,
+00:47:22.186,GESTURE_TX,circle,2,True
+00:47:25.451,EVENT,ref_seq=78 class=can conf=100,20,
+00:47:27.683,GESTURE,circle prob=100,,
+00:47:27.686,GESTURE_TX,circle,2,True
+00:47:29.417,EVENT,ref_seq=88 class=can conf=100,21,
+00:47:37.583,GESTURE,circle prob=97,,
+00:47:37.586,GESTURE_TX,circle,2,True
+00:47:38.449,EVENT,ref_seq=108 class=box conf=100,20,
+00:47:43.683,GESTURE,circle prob=100,,
+00:47:43.686,GESTURE_TX,circle,2,True
+00:47:44.656,EVENT,ref_seq=122 class=box conf=100,20,
+00:47:51.283,GESTURE,circle prob=98,,
+00:47:51.286,GESTURE_TX,circle,2,True
+00:47:52.565,EVENT,ref_seq=140 class=box conf=100,21,
+00:47:52.783,GESTURE,circle prob=100,,
+00:47:52.786,GESTURE_TX,circle,2,True
+00:48:02.283,GESTURE,circle prob=97,,
+00:48:02.286,GESTURE_TX,circle,2,True
+00:48:03.669,EVENT,ref_seq=164 class=snack conf=99,21,
+00:48:12.658,EVENT,ref_seq=184 class=EMPTY conf=100,20,
+00:48:12.684,GESTURE,tap prob=98,,
+00:48:12.684,TAP,ref_seq=184 predicted=EMPTY,,
+00:48:12.686,GESTURE_TX,tap,2,True
+00:48:17.322,TRUTH,ref_seq=184 true=EMPTY,,
+00:48:18.636,EVENT,ref_seq=197 class=EMPTY conf=100,20,
+00:48:19.717,EVENT,ref_seq=202 class=EMPTY conf=100,20,
+00:48:20.362,EVENT,ref_seq=205 class=EMPTY conf=100,20,
+00:48:44.183,GESTURE,circle prob=100,,
+00:48:44.186,GESTURE_TX,circle,2,True
+00:48:45.225,EVENT,ref_seq=1 class=box conf=100,21,
+00:49:17.167,EXT1_LED_BOOST,mode=1 duty=100% adc=1538,747,False
+00:49:19.243,EXT1_LED_BOOST,mode=0 duty=0% adc=693,747,
+00:49:21.132,EXT1_LED_BOOST,mode=1 duty=100% adc=1895,913,False
+00:49:23.209,EXT1_LED_BOOST,mode=0 duty=0% adc=593,913,
+00:49:25.037,EXT1_LED_BOOST,mode=1 duty=100% adc=1409,1017,False
+00:49:27.092,EXT1_LED_BOOST,mode=0 duty=0% adc=597,1017,
+00:49:28.587,EXT1_LED_BOOST,mode=1 duty=100% adc=1413,747,False
+00:49:30.643,EXT1_LED_BOOST,mode=0 duty=0% adc=583,747,
+00:49:31.328,EVENT,ref_seq=94 class=UNKNOWN conf=63,21,
+00:49:31.329,EXT1_LED_BOOST,mode=2 duty=0% adc=590,0,
+00:49:37.483,GESTURE,tap prob=100,,
+00:49:37.484,TAP,ref_seq=94 predicted=UNKNOWN,,
+00:49:37.486,GESTURE_TX,tap,2,True
+00:49:50.668,TRUTH,ref_seq=94 true=snack,,
+00:49:57.383,GESTURE,shake prob=100,,
+00:49:57.403,EXT2_REMOTE_TUNE,target=3(AI 임계값 τ(A)) delta=+1 tries=1,19.7,True
+00:50:01.741,EVENT,ref_seq=157 class=UNKNOWN conf=62,20,
+00:50:01.742,EXT1_LED_BOOST,mode=2 duty=0% adc=607,0,
+00:50:10.783,GESTURE,tap prob=100,,
+00:50:10.783,TAP,ref_seq=157 predicted=UNKNOWN,,
+00:50:10.786,GESTURE_TX,tap,2,True
+00:50:18.534,TRUTH,ref_seq=157 true=snack,,
+00:50:21.783,GESTURE,circle prob=98,,
+00:50:21.786,GESTURE_TX,circle,2,True
+00:50:23.283,GESTURE,circle prob=99,,
+00:50:23.286,GESTURE_TX,circle,2,True
+00:50:23.493,EVENT,ref_seq=202 class=snack conf=100,20,
+00:50:32.114,LINK_STATS,"{'tx': 742, 'rx': 1480, 'ack_rx': 21, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,
+00:50:32.142,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.01 ms, 최대 20.08 ms, 표본 34991",,

@@ -14,6 +14,7 @@ Pi 5 세 대가 UART 로 연결된 분류 게이트. A 가 카메라로 물체�
 | `tools/` | `test_integration.py`(세 노드 종단 시험), `test_gesture_pipeline.py`, `fake_node_b.py`, `uart_ping.py`(선 확인) 등 |
 | `models/` | A 의 모델 `pre_node_a_int8.tflite`(최종) |
 | `logs/` | 실행하면 생기는 CSV 로그 (A: classify·tune, B: node_b, C: node_c) |
+| `logs/오늘실험_20261210-11/` | 12/10~11 시험 기록 모음: A(30회 시험·모르는 물체·classify·tune), B(node_b), C(node_c·제스처 데이터·서보 보정). 파일 설명은 `목록.txt` |
 
 각 보드에는 **저장소 전체**(또는 최소 `common/` + 자기 노드 폴더)를 같은 구조로 둔다. 코드는 `../common` 을 찾는다.
 

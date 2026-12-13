@@ -1,0 +1,42 @@
+time,event,detail,metric,pass
+00:21:56.651,GESTURE,circle prob=100,,
+00:21:56.654,GESTURE_TX,circle,2,True
+00:21:58.251,GESTURE,circle prob=100,,
+00:21:58.253,GESTURE_TX,circle,2,True
+00:21:59.751,GESTURE,circle prob=98,,
+00:21:59.754,GESTURE_TX,circle,2,True
+00:23:19.960,SERVO_CAL,slope=9.499 icpt=1500.0 csv=servo_cal_raw_20261211_002255.csv,before=2.39 after=1.13,True
+00:23:20.651,GESTURE,circle prob=100,,
+00:23:20.654,GESTURE_TX,circle,2,True
+00:23:22.151,GESTURE,circle prob=100,,
+00:23:22.154,GESTURE_TX,circle,2,True
+00:23:23.751,GESTURE,circle prob=100,,
+00:23:23.754,GESTURE_TX,circle,2,True
+00:23:25.351,GESTURE,circle prob=100,,
+00:23:25.354,GESTURE_TX,circle,2,True
+00:23:26.851,GESTURE,circle prob=100,,
+00:23:26.854,GESTURE_TX,circle,2,True
+00:23:28.351,GESTURE,circle prob=100,,
+00:23:28.354,GESTURE_TX,circle,2,True
+00:23:29.851,GESTURE,circle prob=100,,
+00:23:29.854,GESTURE_TX,circle,2,True
+00:23:31.451,GESTURE,circle prob=100,,
+00:23:31.454,GESTURE_TX,circle,2,True
+00:23:33.051,GESTURE,circle prob=100,,
+00:23:33.054,GESTURE_TX,circle,2,True
+00:23:34.651,GESTURE,circle prob=100,,
+00:23:34.654,GESTURE_TX,circle,2,True
+00:23:36.251,GESTURE,circle prob=100,,
+00:23:36.254,GESTURE_TX,circle,2,True
+00:23:37.751,GESTURE,circle prob=100,,
+00:23:37.754,GESTURE_TX,circle,2,True
+00:23:39.351,GESTURE,circle prob=100,,
+00:23:39.354,GESTURE_TX,circle,2,True
+00:23:40.851,GESTURE,circle prob=100,,
+00:23:40.854,GESTURE_TX,circle,2,True
+00:23:42.451,GESTURE,circle prob=100,,
+00:23:42.454,GESTURE_TX,circle,2,True
+00:23:43.951,GESTURE,circle prob=100,,
+00:23:43.954,GESTURE_TX,circle,2,True
+00:23:44.246,LINK_STATS,"{'tx': 171, 'rx': 280, 'ack_rx': 60, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,
+00:23:44.254,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.08 ms, 최대 25.08 ms, 표본 5449",,

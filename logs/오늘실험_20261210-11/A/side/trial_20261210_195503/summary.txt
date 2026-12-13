@@ -1,0 +1,7 @@
+model=pre_node_a_int8.tflite  tau=70%  trials=9/9  cancelled=0
+accuracy = 5/9 = 55.6%  (UNKNOWN 은 틀림)
+true \ pred : snack  can  box  empty  UNKNOWN
+snack : 3  0  0  0  0
+can   : 1  2  0  0  0
+box   : 1  0  0  0  2
+capture+classify ms : median 67.8  max 83.0

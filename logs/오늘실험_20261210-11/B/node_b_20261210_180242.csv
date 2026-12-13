@@ -1,0 +1,187 @@
+time,state,event,detail
+18:02:42.788,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+18:02:42.791,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+18:02:42.818,IDLE,SERVO,angle=0 pulse=1500
+18:02:42.818,IDLE,FSM,IDLE->IDLE (부팅)
+18:02:53.369,IDLE,LOOP,"평균 21.1ms, 최대 37ms"
+18:02:54.741,READY,FSM,IDLE->READY (조이스틱 START)
+18:02:55.883,MANUAL,FSM,READY->MANUAL (조이스틱 좌)
+18:02:55.883,MANUAL,SERVO,angle=-40 pulse=1100
+18:02:56.195,MANUAL,SERVO,angle=0 pulse=1500
+18:02:56.195,READY,FSM,MANUAL->READY (MANUAL 종료)
+18:02:56.486,MANUAL,FSM,READY->MANUAL (조이스틱 우)
+18:02:56.486,MANUAL,SERVO,angle=40 pulse=1900
+18:02:56.901,MANUAL,SERVO,angle=0 pulse=1500
+18:02:56.902,READY,FSM,MANUAL->READY (MANUAL 종료)
+18:02:57.504,MANUAL,FSM,READY->MANUAL (조이스틱 좌)
+18:02:57.504,MANUAL,SERVO,angle=-40 pulse=1100
+18:02:57.816,MANUAL,SERVO,angle=0 pulse=1500
+18:02:57.816,READY,FSM,MANUAL->READY (MANUAL 종료)
+18:02:58.231,MANUAL,FSM,READY->MANUAL (조이스틱 우)
+18:02:58.232,MANUAL,SERVO,angle=40 pulse=1900
+18:02:58.502,MANUAL,SERVO,angle=0 pulse=1500
+18:02:58.502,READY,FSM,MANUAL->READY (MANUAL 종료)
+18:02:59.270,E_STOP,FSM,READY->E_STOP (버튼)
+18:03:03.751,E_STOP,LOOP,"평균 20.9ms, 최대 37ms"
+18:03:04.726,IDLE,FSM,E_STOP->IDLE (RESET)
+18:03:04.727,IDLE,SERVO,angle=0 pulse=1500
+18:03:14.130,IDLE,LOOP,"평균 20.9ms, 최대 37ms"
+18:03:24.518,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:03:34.896,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:03:45.274,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:03:55.652,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:06.031,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:16.409,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:26.787,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:37.168,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:47.546,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:04:57.925,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:05:07.184,IDLE,LOW_LIGHT,adc=2303 > 기준 2200+100
+18:05:07.226,IDLE,LIGHT_RECOVER,recover_ms=41 duty=20% pass=True
+18:05:07.642,IDLE,LIGHT_NORMAL,adc=1054
+18:05:08.127,IDLE,LED_BOOST_TX,mode=1 duty=20.0% adc=1900 recover_ms=41 ack=False tries=3
+18:05:08.305,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:05:08.542,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=1054 recover_ms=41 ack=False tries=3
+18:05:09.822,IDLE,LOW_LIGHT,adc=2363 > 기준 2200+100
+18:05:10.963,IDLE,LIGHT_RECOVER,recover_ms=1140 duty=100% pass=False
+18:05:11.863,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=1790 recover_ms=1140 ack=False tries=3
+18:05:13.017,IDLE,LIGHT_NORMAL,adc=690
+18:05:13.620,IDLE,LOW_LIGHT,adc=2329 > 기준 2200+100
+18:05:13.910,IDLE,LIGHT_RECOVER,recover_ms=290 duty=100% pass=True
+18:05:13.918,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=690 recover_ms=1140 ack=False tries=3
+18:05:14.811,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=2197 recover_ms=290 ack=False tries=3
+18:05:17.667,IDLE,LIGHT_NORMAL,adc=587
+18:05:18.497,IDLE,LOW_LIGHT,adc=2317 > 기준 2200+100
+18:05:18.568,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=587 recover_ms=290 ack=False tries=3
+18:05:18.684,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:05:19.598,IDLE,LIGHT_RECOVER,recover_ms=1100 duty=100% pass=False
+18:05:20.498,IDLE,LED_BOOST_TX,mode=1 duty=100.0% adc=1671 recover_ms=1100 ack=False tries=3
+18:05:21.653,IDLE,LIGHT_NORMAL,adc=574
+18:05:22.554,IDLE,LED_BOOST_TX,mode=0 duty=0% adc=574 recover_ms=1100 ack=False tries=3
+18:05:29.062,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:05:39.438,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:05:49.816,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:00.193,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:10.569,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:20.955,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:31.332,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:41.709,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:06:52.084,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:02.460,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:12.837,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:23.212,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:33.591,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:43.968,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:07:54.346,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:04.722,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:15.099,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:25.477,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:35.855,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:46.233,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:08:56.608,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:06.984,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:17.360,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:27.737,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:38.113,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:48.489,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:09:58.867,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:10:09.246,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:10:19.623,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:10:29.001,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:10:40.378,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:10:50.756,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:01.134,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:11.511,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:21.887,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:32.263,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:42.640,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:11:53.020,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:03.398,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:13.776,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:24.153,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:34.530,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:44.908,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:12:55.284,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:05.662,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:16.039,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:26.416,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:36.776,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:47.129,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:13:57.506,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:07.881,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:18.257,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:28.633,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:39.011,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:49.389,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:14:59.765,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:15:10.141,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:15:20.516,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:15:30.892,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:15:41.270,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:15:51.649,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:02.025,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:12.401,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:22.779,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:33.156,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:43.534,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:16:53.911,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:04.288,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:14.664,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:25.042,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:35.418,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:45.794,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:17:56.170,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:06.549,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:16.926,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:27.300,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:37.676,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:48.053,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:18:58.429,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:19:08.806,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:19:19.181,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:19:29.557,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:19:39.933,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:19:50.308,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:00.683,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:11.059,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:21.436,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:31.811,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:42.187,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:20:52.565,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:02.943,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:13.322,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:23.700,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:34.075,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:44.451,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:21:54.831,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:05.208,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:15.583,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:25.959,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:36.336,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:46.712,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:22:57.088,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:07.464,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:17.840,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:28.216,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:38.594,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:48.970,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:23:59.349,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:24:09.726,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:24:20.103,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:24:30.479,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:24:40.854,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:24:51.229,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:25:01.607,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:25:11.989,IDLE,LOOP,"평균 20.8ms, 최대 37ms"
+18:25:15.725,READY,FSM,IDLE->READY (조이스틱 START)
+18:25:18.008,MANUAL,FSM,READY->MANUAL (조이스틱 우)
+18:25:18.008,MANUAL,SERVO,angle=40 pulse=1900
+18:25:18.278,MANUAL,SERVO,angle=0 pulse=1500
+18:25:18.278,READY,FSM,MANUAL->READY (MANUAL 종료)
+18:25:18.797,READY,REQ_TX,seq=130 light=708 (조이스틱 CHECK)
+18:25:18.797,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=130)
+18:25:21.806,FAULT,FSM,WAIT_RESULT->FAULT (RESULT 시간 초과)
+18:25:22.366,FAULT,LOOP,"평균 20.8ms, 최대 37ms"
+18:25:32.736,FAULT,LOOP,"평균 20.8ms, 최대 37ms"
+18:25:34.614,FAULT,LINK_STATS,"Node A {'tx': 2723, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+18:25:34.616,FAULT,LINK_STATS,"Node C {'tx': 2746, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 16, 'dup': 0, 'badsum': 0, 'send_fail': 8}"

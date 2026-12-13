@@ -1,0 +1,6 @@
+time,state,event,detail
+00:04:46.562,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+00:04:46.573,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+00:04:46.583,IDLE,SERVO,angle=0 pulse=1500
+00:04:46.586,IDLE,FSM,IDLE->IDLE (부팅)
+00:04:47.432,IDLE,HEARTBEAT,Node C alive

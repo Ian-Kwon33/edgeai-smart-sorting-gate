@@ -2,11 +2,16 @@
 __pycache__/
 *.pyc
 .venv/
-logs/
+# 로그: 12/10~11 시험 기록 모음만 올린다 (같은 내용의 원본 복사본 폴더는 올리지 않는다)
+logs/*
+!logs/오늘실험_20261210-11/
 
-# 촬영 데이터 (설명 문서만 올린다)
+# 데이터: 설명 문서, 전처리 결과, 설치 사진만 올린다 (S2는 화면에 접속 주소·학번이 보여서 제외)
 data/*
 !data/README.md
+!data/processed/
+!data/setup_photos/
+data/setup_photos/S2*
 
 # 압축 파일, 강의자료, 보고서, 개인 메모
 *.zip

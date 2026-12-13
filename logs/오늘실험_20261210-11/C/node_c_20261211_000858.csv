@@ -1,0 +1,10 @@
+time,event,detail,metric,pass
+00:09:01.332,GESTURE,circle prob=100,,
+00:09:02.232,GESTURE_TX,circle,900,False
+00:09:02.932,GESTURE,circle prob=100,,
+00:09:03.832,GESTURE_TX,circle,900,False
+00:09:04.432,GESTURE,tap prob=100,,
+00:09:04.432,TAP,분류 결과 없음,,
+00:09:05.332,GESTURE_TX,tap,900,False
+00:09:05.702,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.00 ms, 최대 20.02 ms, 표본 287",,
+00:09:08.397,LINK_STATS,"{'tx': 20, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 6, 'dup': 0, 'badsum': 0, 'send_fail': 3}",,

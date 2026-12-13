@@ -1,0 +1,17 @@
+time,event,detail,metric,pass
+22:59:46.887,EXT1_LED_BOOST,mode=1 duty=100% adc=1816,5017,False
+22:59:53.647,EXT1_LED_BOOST,mode=0 duty=0% adc=625,5017,
+22:59:58.084,EXT1_LED_BOOST,mode=1 duty=100% adc=2100,2384,False
+23:00:00.158,EXT1_LED_BOOST,mode=0 duty=0% adc=616,2384,
+23:07:33.304,EXT1_LED_BOOST,mode=1 duty=89% adc=2027,186,True
+23:07:37.513,EXT1_LED_BOOST,mode=0 duty=0% adc=543,186,
+23:08:46.830,EVENT,ref_seq=155 class=UNKNOWN conf=64,20,
+23:08:46.831,EXT1_LED_BOOST,mode=2 duty=0% adc=544,0,
+23:09:13.419,EVENT,ref_seq=210 class=EMPTY conf=100,20,
+23:10:15.409,FAULT_INJECT,bitflip,1,
+23:10:37.997,FAULT_INJECT,drop,0,
+23:11:16.337,FAULT_INJECT,header,0,
+23:11:25.342,FAULT_INJECT,badsum,1,
+23:11:37.231,FAULT_MIXED,total=100 valid=89 acked=89 damaged=11 nack=5,,True
+23:15:29.139,FAULT_INJECT,servo 250deg,,True
+23:16:11.547,LINK_STATS,"{'tx': 1350, 'rx': 2384, 'ack_rx': 90, 'nack_rx': 7, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,

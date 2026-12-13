@@ -1,0 +1,393 @@
+time,state,event,detail
+22:29:07.556,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+22:29:07.556,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+22:29:07.557,IDLE,SERVO,angle=0 pulse=1500
+22:29:07.557,IDLE,FSM,IDLE->IDLE (부팅)
+22:29:07.600,IDLE,HEARTBEAT,Node A alive
+22:29:17.409,IDLE,HEARTBEAT,Node C alive
+22:29:17.907,IDLE,LOOP,"평균 20.7ms, 최대 21ms"
+22:29:20.190,IDLE,GESTURE_RX,circle prob=100
+22:29:20.191,READY,FSM,IDLE->READY (circle 제스처)
+22:29:21.792,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:23.390,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:24.885,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:26.484,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:27.979,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:28.287,READY,LOOP,"평균 20.7ms, 최대 21ms"
+22:29:29.598,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:31.197,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:32.692,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:34.291,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:35.890,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:37.489,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:38.669,READY,LOOP,"평균 20.7ms, 최대 21ms"
+22:29:38.984,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:40.582,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:42.098,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:29:43.009,READY,REQ_TX,seq=85 light=638 (조이스틱 CHECK)
+22:29:43.010,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=85)
+22:29:43.030,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=21 seq=137
+22:29:43.031,WAIT_RESULT,EVENT_TX,ref_seq=85 class=0xfe conf=100 latency_ms=21
+22:29:43.031,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:43.698,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:45.192,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:46.688,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:48.286,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:48.596,READY,REQ_TX,seq=103 light=661 (조이스틱 CHECK)
+22:29:48.596,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=103)
+22:29:48.617,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=148
+22:29:48.617,WAIT_RESULT,EVENT_TX,ref_seq=103 class=0xfe conf=100 latency_ms=20
+22:29:48.617,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:49.052,READY,LOOP,"평균 20.7ms, 최대 21ms"
+22:29:49.782,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:51.381,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:51.794,READY,REQ_TX,seq=113 light=667 (조이스틱 CHECK)
+22:29:51.794,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=113)
+22:29:51.815,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=154
+22:29:51.815,WAIT_RESULT,EVENT_TX,ref_seq=113 class=0xfe conf=100 latency_ms=20
+22:29:51.815,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:52.791,READY,REQ_TX,seq=117 light=671 (조이스틱 CHECK)
+22:29:52.791,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=117)
+22:29:52.812,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=156
+22:29:52.812,WAIT_RESULT,EVENT_TX,ref_seq=117 class=0xfe conf=100 latency_ms=20
+22:29:52.812,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:52.898,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=3
+22:29:53.498,READY,REQ_TX,seq=121 light=658 (조이스틱 CHECK)
+22:29:53.498,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=121)
+22:29:53.519,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=21 seq=158
+22:29:53.519,WAIT_RESULT,EVENT_TX,ref_seq=121 class=0xfe conf=100 latency_ms=21
+22:29:53.520,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:53.935,READY,REQ_TX,seq=124 light=664 (조이스틱 CHECK)
+22:29:53.935,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=124)
+22:29:53.956,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=21 seq=160
+22:29:53.956,WAIT_RESULT,EVENT_TX,ref_seq=124 class=0xfe conf=100 latency_ms=21
+22:29:53.956,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:54.454,READY,REQ_TX,seq=127 light=635 (조이스틱 CHECK)
+22:29:54.454,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=127)
+22:29:54.475,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=21 seq=161
+22:29:54.476,WAIT_RESULT,EVENT_TX,ref_seq=127 class=0xfe conf=100 latency_ms=21
+22:29:54.476,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:29:54.478,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:29:59.436,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:30:01.657,E_STOP,FSM,READY->E_STOP (버튼)
+22:30:05.286,IDLE,FSM,E_STOP->IDLE (RESET)
+22:30:05.287,IDLE,SERVO,angle=0 pulse=1500
+22:30:09.810,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:30:13.401,IDLE,HEARTBEAT,Node C lost
+22:30:13.401,FAULT,FSM,IDLE->FAULT (Node C 하트비트 3초 없음)
+22:30:16.553,FAULT,HEARTBEAT,Node C alive
+22:30:20.182,FAULT,LOOP,"평균 20.7ms, 최대 21ms"
+22:30:26.384,E_STOP,FSM,FAULT->E_STOP (버튼)
+22:30:29.391,IDLE,FSM,E_STOP->IDLE (RESET)
+22:30:29.392,IDLE,SERVO,angle=0 pulse=1500
+22:30:30.554,IDLE,LOOP,"평균 20.7ms, 최대 21ms"
+22:30:40.930,IDLE,LOOP,"평균 20.7ms, 최대 21ms"
+22:30:50.625,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:30:51.307,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:30:55.317,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:30:56.975,IDLE,CAL_SET,pulse=1100
+22:30:59.009,IDLE,CAL_SET,pulse=1200
+22:31:01.044,IDLE,CAL_SET,pulse=1300
+22:31:01.686,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:03.078,IDLE,CAL_SET,pulse=1400
+22:31:05.111,IDLE,CAL_SET,pulse=1500
+22:31:07.146,IDLE,CAL_SET,pulse=1600
+22:31:09.201,IDLE,CAL_SET,pulse=1700
+22:31:11.236,IDLE,CAL_SET,pulse=1800
+22:31:12.065,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:13.249,IDLE,CAL_SET,pulse=1900
+22:31:15.304,IDLE,CAL_SET,pulse=1100
+22:31:17.338,IDLE,CAL_SET,pulse=1200
+22:31:19.372,IDLE,CAL_SET,pulse=1300
+22:31:21.385,IDLE,CAL_SET,pulse=1400
+22:31:22.444,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:23.420,IDLE,CAL_SET,pulse=1500
+22:31:25.434,IDLE,CAL_SET,pulse=1600
+22:31:27.448,IDLE,CAL_SET,pulse=1700
+22:31:29.482,IDLE,CAL_SET,pulse=1800
+22:31:31.515,IDLE,CAL_SET,pulse=1900
+22:31:32.822,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:33.550,IDLE,CAL_SET,pulse=1100
+22:31:35.584,IDLE,CAL_SET,pulse=1200
+22:31:37.619,IDLE,CAL_SET,pulse=1300
+22:31:39.653,IDLE,CAL_SET,pulse=1400
+22:31:41.687,IDLE,CAL_SET,pulse=1500
+22:31:43.202,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:43.722,IDLE,CAL_SET,pulse=1600
+22:31:45.756,IDLE,CAL_SET,pulse=1700
+22:31:47.791,IDLE,CAL_SET,pulse=1800
+22:31:49.805,IDLE,CAL_SET,pulse=1900
+22:31:51.880,IDLE,CAL_COEF,slope=10.000 icpt=1500.0
+22:31:51.881,IDLE,SERVO,angle=0 pulse=1500
+22:31:51.881,IDLE,SERVO_TEST,angle=0
+22:31:53.583,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:31:53.915,IDLE,SERVO_TEST,angle=-30
+22:31:53.916,IDLE,SERVO,angle=-30 pulse=1200
+22:31:55.929,IDLE,SERVO_TEST,angle=-15
+22:31:55.929,IDLE,SERVO,angle=-15 pulse=1350
+22:31:57.964,IDLE,SERVO_TEST,angle=0
+22:31:57.964,IDLE,SERVO,angle=0 pulse=1500
+22:31:59.977,IDLE,SERVO_TEST,angle=15
+22:31:59.978,IDLE,SERVO,angle=15 pulse=1650
+22:32:01.991,IDLE,SERVO_TEST,angle=30
+22:32:01.991,IDLE,SERVO,angle=30 pulse=1800
+22:32:03.963,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:04.026,IDLE,CAL_COEF_REJECT,slope=66.213 icpt=1500.0
+22:32:04.047,IDLE,SERVO_TEST,angle=0
+22:32:04.047,IDLE,SERVO,angle=0 pulse=1500
+22:32:06.081,IDLE,SERVO_TEST,angle=-30
+22:32:06.081,IDLE,SERVO,angle=-30 pulse=1200
+22:32:08.115,IDLE,SERVO_TEST,angle=-15
+22:32:08.115,IDLE,SERVO,angle=-15 pulse=1350
+22:32:10.128,IDLE,SERVO_TEST,angle=0
+22:32:10.129,IDLE,SERVO,angle=0 pulse=1500
+22:32:12.162,IDLE,SERVO_TEST,angle=15
+22:32:12.162,IDLE,SERVO,angle=15 pulse=1650
+22:32:14.197,IDLE,SERVO_TEST,angle=30
+22:32:14.197,IDLE,SERVO,angle=30 pulse=1800
+22:32:14.342,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:16.275,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:17.874,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:19.369,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:20.967,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:22.462,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:24.061,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:24.722,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:25.555,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:27.174,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:28.773,IDLE,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:30.372,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:31.866,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:33.361,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:34.959,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:35.102,IDLE,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:36.475,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:38.074,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=3
+22:32:39.672,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:41.167,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:42.663,IDLE,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:32:44.156,IDLE,GESTURE_RX,circle prob=100
+22:32:44.156,IDLE,SERVO,angle=0 pulse=1500
+22:32:44.156,READY,FSM,IDLE->READY (circle 제스처)
+22:32:45.485,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:45.672,READY,GESTURE_RX,circle prob=100
+22:32:47.561,READY,GESTURE_RX,circle prob=100
+22:32:48.828,READY,REQ_TX,seq=240 light=621 (조이스틱 CHECK)
+22:32:48.828,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=240)
+22:32:48.849,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=102
+22:32:48.849,WAIT_RESULT,EVENT_TX,ref_seq=240 class=0xfe conf=100 latency_ms=20
+22:32:48.849,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:32:49.057,READY,GESTURE_RX,circle prob=100
+22:32:49.659,READY,REQ_TX,seq=244 light=622 (조이스틱 CHECK)
+22:32:49.660,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=244)
+22:32:49.680,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=104
+22:32:49.681,WAIT_RESULT,EVENT_TX,ref_seq=244 class=0xfe conf=100 latency_ms=20
+22:32:49.681,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:32:50.325,READY,REQ_TX,seq=247 light=608 (조이스틱 CHECK)
+22:32:50.325,WAIT_RESULT,FSM,READY->WAIT_RESULT (REQ seq=247)
+22:32:50.346,WAIT_RESULT,RESULT_RX,class=0xfe conf=100 infer_ms=2 latency_ms=20 seq=105
+22:32:50.346,WAIT_RESULT,EVENT_TX,ref_seq=247 class=0xfe conf=100 latency_ms=20
+22:32:50.346,READY,FSM,WAIT_RESULT->READY (EMPTY)
+22:32:51.757,READY,GESTURE_RX,tap prob=100
+22:32:53.567,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:55.165,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:32:55.869,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:32:56.761,READY,GESTURE_RX,tap prob=100
+22:32:58.257,READY,GESTURE_RX,tap prob=100
+22:32:59.856,READY,GESTURE_RX,circle prob=100
+22:33:01.454,READY,GESTURE_RX,circle prob=100
+22:33:06.249,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:16.626,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:23.456,READY,GESTURE_RX,tap prob=100
+22:33:27.003,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:29.763,READY,GESTURE_RX,circle prob=100
+22:33:31.365,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:33:33.064,READY,GESTURE_RX,circle prob=99
+22:33:34.871,READY,GESTURE_RX,circle prob=100
+22:33:36.470,READY,GESTURE_RX,circle prob=100
+22:33:37.382,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:38.358,READY,GESTURE_RX,circle prob=100
+22:33:42.861,READY,GESTURE_RX,tap prob=90
+22:33:44.356,READY,GESTURE_RX,circle prob=100
+22:33:45.974,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:33:47.751,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:49.368,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:33:50.965,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:33:52.564,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:33:54.162,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:33:55.760,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:33:57.358,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:33:58.124,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:33:58.957,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:00.556,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:02.175,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:03.774,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:05.373,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:06.971,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:08.505,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:34:08.571,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:10.065,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:11.663,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:13.262,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:14.757,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:16.356,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:17.872,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:18.887,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:34:19.116,READY,LOW_LIGHT,adc=2337 > 기준 2200+100
+22:34:19.324,READY,LIGHT_RECOVER,recover_ms=207 duty=100% pass=True
+22:34:19.327,READY,LED_BOOST_TX,mode=1 duty=99.99999999999999% adc=1863 recover_ms=207 ack=True tries=1
+22:34:19.368,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:20.967,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:21.401,READY,LIGHT_NORMAL,adc=727
+22:34:21.404,READY,LED_BOOST_TX,mode=0 duty=0% adc=727 recover_ms=207 ack=True tries=1
+22:34:22.356,READY,LOW_LIGHT,adc=2333 > 기준 2200+100
+22:34:22.462,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:22.876,READY,LIGHT_RECOVER,recover_ms=519 duty=100% pass=False
+22:34:22.878,READY,LED_BOOST_TX,mode=1 duty=100.0% adc=1514 recover_ms=519 ack=True tries=1
+22:34:24.062,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:24.931,READY,LIGHT_NORMAL,adc=612
+22:34:24.934,READY,LED_BOOST_TX,mode=0 duty=0% adc=612 recover_ms=519 ack=True tries=1
+22:34:25.557,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=3
+22:34:27.155,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:28.754,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:29.270,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:34:30.373,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:31.868,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:33.363,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:34.961,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:36.559,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:38.054,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:39.649,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:34:39.673,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:41.168,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:42.767,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:44.366,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:45.861,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:47.460,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:48.955,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:34:50.031,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:34:50.471,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:52.069,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:53.565,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:55.162,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:56.761,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:58.360,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:34:59.959,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:35:00.413,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:35:01.474,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:35:02.969,READY,TUNE,target=3 delta=+1 A_ack=True B_ms=2
+22:35:04.568,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:06.167,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:07.766,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:09.261,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:10.755,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:10.794,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:35:12.374,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:13.869,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:15.364,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:16.963,READY,TUNE,target=3 delta=-1 A_ack=True B_ms=2
+22:35:18.456,READY,GESTURE_RX,circle prob=100
+22:35:21.174,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:35:31.550,READY,LOOP,"평균 20.8ms, 최대 21ms"
+22:35:37.590,READY,HEARTBEAT,Node C lost
+22:35:37.590,FAULT,FSM,READY->FAULT (Node C 하트비트 3초 없음)
+22:35:41.926,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:35:52.294,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:02.662,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:13.031,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:23.398,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:33.766,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:44.132,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:36:54.500,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:04.865,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:15.233,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:25.600,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:35.967,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:46.333,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:37:56.702,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:38:07.069,FAULT,LOOP,"평균 20.8ms, 최대 21ms"
+22:38:17.441,FAULT,LOOP,"평균 20.8ms, 최대 25ms"
+22:38:27.800,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:38:37.442,FAULT,HEARTBEAT,Node C alive
+22:38:38.167,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:38:48.537,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:38:57.910,E_STOP,FSM,FAULT->E_STOP (버튼)
+22:38:58.906,E_STOP,LOOP,"평균 20.7ms, 최대 25ms"
+22:39:02.723,IDLE,FSM,E_STOP->IDLE (RESET)
+22:39:02.723,IDLE,SERVO,angle=0 pulse=1500
+22:39:09.283,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:39:19.658,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:39:30.036,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:39:40.411,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:39:50.786,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:01.163,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:11.540,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:21.918,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:32.295,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:42.673,IDLE,LOOP,"평균 20.7ms, 최대 25ms"
+22:40:43.462,IDLE,HEARTBEAT,Node C lost
+22:40:43.462,FAULT,FSM,IDLE->FAULT (Node C 하트비트 3초 없음)
+22:40:53.044,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:03.412,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:13.779,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:24.150,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:26.329,FAULT,HEARTBEAT,Node C alive
+22:41:29.462,FAULT,CAL_SET_REJECT,pulse=1100
+22:41:34.338,FAULT,CAL_SET_REJECT,pulse=1100
+22:41:34.524,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:44.893,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:41:55.260,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:05.628,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:15.994,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:26.360,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:36.727,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:42.347,FAULT,HEARTBEAT,Node C lost
+22:42:47.097,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:42:57.466,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:07.834,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:18.202,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:28.572,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:38.942,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:49.309,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:43:59.678,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:44:10.042,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:44:20.412,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:44:30.779,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:44:41.146,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:44:51.513,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:01.881,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:12.249,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:22.616,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:32.984,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:43.352,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:45:53.717,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:04.084,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:14.451,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:24.819,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:35.186,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:45.551,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:46:55.919,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:06.285,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:16.654,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:27.023,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:37.393,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:47.762,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:47:58.128,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:48:08.498,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:48:18.866,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:48:29.233,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:48:39.602,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:48:49.971,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:00.339,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:10.706,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:21.074,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:31.443,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:41.810,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:49:52.180,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:02.549,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:12.916,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:23.285,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:33.652,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:44.022,FAULT,LOOP,"평균 20.7ms, 최대 25ms"
+22:50:44.185,FAULT,LINK_STATS,"Node A {'tx': 2696, 'rx': 1410, 'ack_rx': 103, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+22:50:44.215,FAULT,LINK_STATS,"Node C {'tx': 2776, 'rx': 764, 'ack_rx': 4, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 24, 'badsum': 0, 'send_fail': 0}"

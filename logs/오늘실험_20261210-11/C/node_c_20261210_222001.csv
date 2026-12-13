@@ -1,0 +1,10 @@
+time,event,detail,metric,pass
+22:20:08.267,SERVO_CAL_FAIL,CAL_SET 1100us 에 B 가 ACK 하지 않았다,,
+22:20:28.953,GESTURE,tap prob=97,,
+22:20:28.953,TAP,분류 결과 없음,,
+22:20:28.955,GESTURE_TX,tap,2,True
+22:20:29.112,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.01 ms, 최대 20.04 ms, 표본 1332",,
+22:20:29.492,SERVO_CAL_FAIL,[Errno 121] Remote I/O error,,
+22:23:59.805,SERVO_CAL,slope=10983.384 icpt=1500.0 csv=servo_cal_raw_20261210_222335.csv,before=20.79 after=21.75,False
+22:28:51.743,SERVO_CAL,slope=388.517 icpt=1500.0 csv=servo_cal_raw_20261210_222827.csv,before=30.57 after=24.36,False
+22:29:04.407,LINK_STATS,"{'tx': 631, 'rx': 972, 'ack_rx': 84, 'nack_rx': 0, 'nack_tx': 0, 'retx': 2, 'dup': 0, 'badsum': 0, 'send_fail': 1}",,

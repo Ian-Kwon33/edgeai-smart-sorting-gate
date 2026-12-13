@@ -1,0 +1,25 @@
+time,state,event,detail
+00:29:02.564,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+00:29:02.565,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+00:29:02.566,IDLE,SERVO,angle=0 pulse=1500
+00:29:02.566,IDLE,FSM,IDLE->IDLE (부팅)
+00:29:07.721,IDLE,HEARTBEAT,Node A alive
+00:29:08.552,IDLE,HEARTBEAT,Node C alive
+00:29:11.354,IDLE,GESTURE_RX,circle prob=100
+00:29:11.354,READY,FSM,IDLE->READY (circle 제스처)
+00:29:12.931,READY,LOOP,"평균 20.7ms, 최대 24ms"
+00:29:12.953,READY,GESTURE_RX,circle prob=99
+00:29:14.448,READY,GESTURE_RX,circle prob=92
+00:29:15.943,READY,GESTURE_RX,circle prob=88
+00:29:17.541,READY,GESTURE_RX,circle prob=87
+00:29:19.037,READY,GESTURE_RX,circle prob=87
+00:29:20.656,READY,GESTURE_RX,circle prob=87
+00:29:22.255,READY,GESTURE_RX,circle prob=87
+00:29:23.314,READY,LOOP,"평균 20.7ms, 최대 24ms"
+00:29:23.750,READY,GESTURE_RX,circle prob=87
+00:29:27.549,READY,HEARTBEAT,Node C lost
+00:29:27.549,FAULT,FSM,READY->FAULT (Node C 하트비트 3초 없음)
+00:29:29.729,FAULT,HEARTBEAT,Node A lost
+00:29:33.690,FAULT,LOOP,"평균 20.7ms, 최대 24ms"
+00:29:37.340,FAULT,LINK_STATS,"Node A {'tx': 70, 'rx': 20, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+00:29:37.377,FAULT,LINK_STATS,"Node C {'tx': 79, 'rx': 26, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"

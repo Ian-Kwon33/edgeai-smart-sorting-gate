@@ -1,0 +1,22 @@
+time,event,detail,metric,pass
+23:20:55.864,GESTURE,circle prob=98,,
+23:20:55.866,GESTURE_TX,circle,2,True
+23:21:03.464,GESTURE,tap prob=100,,
+23:21:03.464,TAP,분류 결과 없음,,
+23:21:03.466,GESTURE_TX,tap,2,True
+23:21:04.964,GESTURE,circle prob=100,,
+23:21:04.966,GESTURE_TX,circle,2,True
+23:21:08.956,EVENT,ref_seq=44 class=can conf=98,20,
+23:21:31.064,GESTURE,tap prob=100,,
+23:21:31.064,TAP,ref_seq=44 predicted=can,,
+23:21:31.066,GESTURE_TX,tap,2,True
+23:21:39.597,TRUTH,ref_seq=44 true=box,,
+23:22:02.464,GESTURE,tap prob=100,,
+23:22:02.464,TAP,ref_seq=44 predicted=can,,
+23:22:02.466,GESTURE_TX,tap,2,True
+23:22:54.864,GESTURE,tap prob=100,,
+23:22:54.864,TAP,ref_seq=44 predicted=can,,
+23:22:54.866,GESTURE_TX,tap,2,True
+23:23:01.157,IMU_DT,"IMU dt: 평균 20.00 ms (목표 20), 표준편차 0.00 ms, 최대 20.08 ms, 표본 6778",,
+23:24:11.244,EVENT,ref_seq=152 class=can conf=98,20,
+23:24:12.875,LINK_STATS,"{'tx': 215, 'rx': 417, 'ack_rx': 6, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,

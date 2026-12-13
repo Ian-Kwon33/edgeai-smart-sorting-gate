@@ -1,0 +1,48 @@
+time,state,event,detail
+23:58:06.477,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+23:58:06.477,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+23:58:06.482,IDLE,SERVO,angle=0 pulse=1500
+23:58:06.482,IDLE,FSM,IDLE->IDLE (부팅)
+23:58:16.838,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:58:22.297,IDLE,HEARTBEAT,Node C alive
+23:58:27.214,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:58:37.589,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:58:47.966,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:58:58.343,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:59:08.720,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:59:19.095,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:59:29.471,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:59:39.846,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+23:59:50.222,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:00.596,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:10.970,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:20.311,IDLE,HEARTBEAT,Node C lost
+00:00:20.311,FAULT,FSM,IDLE->FAULT (Node C 하트비트 3초 없음)
+00:00:21.348,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:31.718,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:42.088,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:00:52.455,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:02.822,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:13.190,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:23.555,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:33.922,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:44.290,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:01:54.656,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:02:05.017,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+00:02:15.377,FAULT,LOOP,"평균 20.7ms, 최대 23ms"
+00:02:25.727,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:02:36.093,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:02:46.459,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:02:56.824,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:07.190,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:17.556,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:27.921,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:38.287,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:48.641,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:03:58.991,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:04:09.360,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:04:19.731,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:04:30.088,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+00:04:36.424,FAULT,HEARTBEAT,Node C alive
+00:04:40.296,FAULT,LINK_STATS,"Node A {'tx': 782, 'rx': 0, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+00:04:40.311,FAULT,LINK_STATS,"Node C {'tx': 783, 'rx': 120, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 1, 'retx': 0, 'dup': 0, 'badsum': 1, 'send_fail': 0}"

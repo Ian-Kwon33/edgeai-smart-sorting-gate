@@ -1,0 +1,20 @@
+time,event,detail,metric,pass
+00:29:11.314,GESTURE,circle prob=100,,
+00:29:11.316,GESTURE_TX,circle,2,True
+00:29:12.914,GESTURE,circle prob=99,,
+00:29:12.916,GESTURE_TX,circle,2,True
+00:29:14.414,GESTURE,circle prob=92,,
+00:29:14.416,GESTURE_TX,circle,2,True
+00:29:15.914,GESTURE,circle prob=88,,
+00:29:15.916,GESTURE_TX,circle,2,True
+00:29:17.514,GESTURE,circle prob=87,,
+00:29:17.516,GESTURE_TX,circle,2,True
+00:29:19.014,GESTURE,circle prob=87,,
+00:29:19.016,GESTURE_TX,circle,2,True
+00:29:20.614,GESTURE,circle prob=87,,
+00:29:20.616,GESTURE_TX,circle,2,True
+00:29:22.214,GESTURE,circle prob=87,,
+00:29:22.216,GESTURE_TX,circle,2,True
+00:29:23.714,GESTURE,circle prob=87,,
+00:29:23.716,GESTURE_TX,circle,2,True
+00:29:25.077,LINK_STATS,"{'tx': 26, 'rx': 43, 'ack_rx': 9, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,

@@ -1,0 +1,2 @@
+time,event,detail,metric,pass
+00:05:06.338,LINK_STATS,"{'tx': 30, 'rx': 29, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,

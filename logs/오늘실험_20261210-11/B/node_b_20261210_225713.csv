@@ -1,0 +1,86 @@
+time,state,event,detail
+22:57:13.144,IDLE,UART_OPEN,/dev/ttyAMA1 Node A
+22:57:13.145,IDLE,UART_OPEN,/dev/ttyAMA2 Node C
+22:57:13.146,IDLE,SERVO,angle=0 pulse=1500
+22:57:13.146,IDLE,FSM,IDLE->IDLE (부팅)
+22:57:13.564,IDLE,HEARTBEAT,Node A alive
+22:57:13.585,IDLE,HEARTBEAT,Node C alive
+22:57:23.498,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+22:57:33.419,E_STOP,FSM,IDLE->E_STOP (버튼)
+22:57:33.875,E_STOP,LOOP,"평균 20.7ms, 최대 22ms"
+22:57:44.243,E_STOP,LOOP,"평균 20.7ms, 최대 22ms"
+22:57:54.612,E_STOP,LOOP,"평균 20.7ms, 최대 22ms"
+22:58:04.979,E_STOP,LOOP,"평균 20.7ms, 최대 22ms"
+22:58:15.343,E_STOP,LOOP,"평균 20.7ms, 최대 22ms"
+22:58:24.299,IDLE,FSM,E_STOP->IDLE (RESET)
+22:58:24.299,IDLE,SERVO,angle=0 pulse=1500
+22:58:25.711,IDLE,LOOP,"평균 20.7ms, 최대 22ms"
+22:58:33.577,IDLE,HEARTBEAT,Node A lost
+22:58:33.578,FAULT,FSM,IDLE->FAULT (Node A 하트비트 3초 없음)
+22:58:36.088,FAULT,LOOP,"평균 20.7ms, 최대 22ms"
+22:58:40.590,FAULT,HEARTBEAT,Node A alive
+22:58:46.451,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:58:56.817,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:07.187,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:07.603,FAULT,HEARTBEAT,Node C lost
+22:59:17.559,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:17.601,FAULT,HEARTBEAT,Node C alive
+22:59:27.925,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:38.291,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:41.879,FAULT,LOW_LIGHT,adc=2339 > 기준 2200+100
+22:59:46.897,FAULT,LIGHT_RECOVER,recover_ms=5017 duty=100% pass=False
+22:59:46.899,FAULT,LED_BOOST_TX,mode=1 duty=100.0% adc=1816 recover_ms=5017 ack=True tries=1
+22:59:48.660,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+22:59:53.657,FAULT,LIGHT_NORMAL,adc=625
+22:59:53.659,FAULT,LED_BOOST_TX,mode=0 duty=0% adc=625 recover_ms=5017 ack=True tries=1
+22:59:55.710,FAULT,LOW_LIGHT,adc=2318 > 기준 2200+100
+22:59:58.094,FAULT,LIGHT_RECOVER,recover_ms=2384 duty=100% pass=False
+22:59:58.097,FAULT,LED_BOOST_TX,mode=1 duty=100.0% adc=2100 recover_ms=2384 ack=True tries=1
+22:59:59.027,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:00:00.169,FAULT,LIGHT_NORMAL,adc=616
+23:00:00.171,FAULT,LED_BOOST_TX,mode=0 duty=0% adc=616 recover_ms=2384 ack=True tries=1
+23:00:09.394,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:00:19.759,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:00:30.116,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:00:40.486,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:00:50.851,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:01.215,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:11.581,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:21.946,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:32.310,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:42.677,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:01:53.044,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:03.409,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:13.773,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:24.139,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:34.508,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:44.877,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:02:55.246,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:05.613,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:15.979,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:26.347,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:36.716,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:47.068,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:03:57.405,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:07.772,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:18.137,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:28.506,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:38.875,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:49.245,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:04:59.614,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:05:09.971,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:05:20.336,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:05:30.703,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:05:41.070,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:05:51.436,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:06:01.802,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:06:12.169,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:06:22.534,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:06:32.901,FAULT,LOOP,"평균 20.7ms, 최대 26ms"
+23:06:43.346,FAULT,LOOP,"평균 20.7ms, 최대 30ms"
+23:06:53.717,FAULT,LOOP,"평균 20.7ms, 최대 30ms"
+23:07:04.076,FAULT,LOOP,"평균 20.7ms, 최대 30ms"
+23:07:14.445,FAULT,LOOP,"평균 20.7ms, 최대 30ms"
+23:07:25.396,FAULT,LOOP,"평균 20.8ms, 최대 75ms"
+23:07:26.083,FAULT,LINK_STATS,"Node A {'tx': 1217, 'rx': 604, 'ack_rx': 0, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"
+23:07:26.109,FAULT,LINK_STATS,"Node C {'tx': 1221, 'rx': 605, 'ack_rx': 4, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}"

@@ -1,0 +1,4 @@
+time,event,detail,metric,pass
+22:41:29.481,SERVO_CAL_FAIL,[Errno 121] Remote I/O error,,
+22:41:34.746,SERVO_CAL_FAIL,[Errno 121] Remote I/O error,,
+22:42:39.680,LINK_STATS,"{'tx': 76, 'rx': 148, 'ack_rx': 2, 'nack_rx': 0, 'nack_tx': 0, 'retx': 0, 'dup': 0, 'badsum': 0, 'send_fail': 0}",,
