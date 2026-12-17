@@ -8,8 +8,8 @@ A, B, C 세 노드가 **같은 두 파일**을 쓴다. 다른 언어(C/C++)로 �
 
 | 링크 | Node B 쪽 | 상대 쪽 | 설정 |
 |---|---|---|---|
-| L1: A ↔ B | `/dev/ttyAMA0` (GPIO14 TX, GPIO15 RX, 물리 핀 8·10) | Node A `/dev/ttyAMA0` (물리 핀 8·10) | `dtparam=uart0=on`, `serial-getty@ttyAMA0` 끄기 |
-| L2: B ↔ C | `/dev/ttyAMA2` (GPIO4 TX, GPIO5 RX, 물리 핀 7·29) | Node C `/dev/ttyAMA0` (물리 핀 8·10) | B: `dtoverlay=uart2-pi5`, C: `dtparam=uart0=on` |
+| L1: A ↔ B | B `/dev/ttyAMA1` (물리 핀 27 TX·28 RX) | Node A `/dev/ttyAMA4` (물리 핀 32 TX·33 RX) | A: `dtoverlay=uart4-pi5`, B: `dtoverlay=uart1-pi5` |
+| L2: B ↔ C | B `/dev/ttyAMA2` (GPIO4 TX, GPIO5 RX, 물리 핀 7·29) | Node C `/dev/ttyAMA0` (물리 핀 8·10) | B: `dtoverlay=uart2-pi5`, C: `dtparam=uart0=on`, `serial-getty@ttyAMA0` 끄기 |
 
 115200 bps, 8N1, **TX–RX 교차**, **GND 공통**, 3.3V 신호. 5V 핀끼리 연결 금지.
 (옛 C 코드는 C 쪽 포트가 `/dev/ttyAMA2` 로 되어 있었다. C 보드에서는 `/dev/ttyAMA0` 이 맞다.)

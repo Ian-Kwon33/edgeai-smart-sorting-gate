@@ -17,15 +17,15 @@
 
 ```bash
 python3 main.py --fake-result can      # 가짜 A: 카메라·모델 없이 항상 can(1)로 답한다 (B 와 통신만 시험할 때)
-python3 main.py                        # 진짜: 카메라 + INT8 모델로 분류해서 RESULT 를 보낸다
-python3 main.py --verbose              # 주고받는 패킷을 모두 출력
+python3 main.py --port /dev/ttyAMA4                        # 진짜: 카메라 + INT8 모델로 분류해서 RESULT 를 보낸다
+python3 main.py --port /dev/ttyAMA4 --verbose              # 주고받는 패킷을 모두 출력
 ```
 
 필요한 패키지(Pi): `ai-edge-litert`, `pyserial`, `opencv`, `numpy`, `picamera2`.
 
 ## UART (L1: A ↔ B)
 
-- A: `/dev/ttyAMA0` (물리 핀 8 TX, 10 RX), B: `/dev/ttyAMA0` (물리 핀 8 TX, 10 RX), 양쪽 `dtparam=uart0=on`
+- A: `/dev/ttyAMA4` (물리 핀 32 TX, 33 RX, `dtoverlay=uart4-pi5`), B: `/dev/ttyAMA1` (물리 핀 27 TX, 28 RX, `dtoverlay=uart1-pi5`). A 의 8번 핀이 손상되어 옮겼다. 실행할 때 `--port /dev/ttyAMA4` 를 붙인다(저장소 최상위의 `run_node_a.sh` 가 붙여 준다).
 - 115200 bps, 8N1, **TX–RX 교차, GND 공통**, 3.3V
 - 프레임: `AA 55 | LEN | TYPE | SEQ | PAYLOAD | CHKSUM` (LEN = TYPE 부터 PAYLOAD 끝까지, CHKSUM = LEN 부터 PAYLOAD 끝까지 합 & 0xFF, Big-endian)
 - 예제: RESULT(class 1, conf 92, 8ms, SEQ 5) = `AA 55 06 02 05 01 5C 00 08 72`
@@ -36,7 +36,7 @@ python3 main.py --verbose              # 주고받는 패킷을 모두 출력
 양쪽에서 (다른 프로그램은 끄고) 실행하면 서로 하트비트가 "받음:" 으로 보여야 한다.
 
 ```bash
-python3 tools/uart_ping.py /dev/ttyAMA0
+python3 tools/uart_ping.py /dev/ttyAMA4     # A (B 는 /dev/ttyAMA1)
 ```
 
 ## 한 대로 시험 (B 없이)

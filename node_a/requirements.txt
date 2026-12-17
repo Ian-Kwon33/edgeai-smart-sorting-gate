@@ -1,0 +1,5 @@
+# Node A (Raspberry Pi 5). picamera2 는 pip 가 아니라 apt 패키지(python3-picamera2)를 쓴다.
+ai-edge-litert
+pyserial
+numpy
+opencv-python-headless
